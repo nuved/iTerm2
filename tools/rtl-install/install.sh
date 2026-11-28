@@ -27,4 +27,4 @@ fi
 mv "$staging/iTerm2-RTL.app" "$dest"
 rm -rf "$staging"
 echo "Installed $dest"
-echo "Start it with: open -n $dest --args -suite iTerm2-rtl"
+echo "Start it with: tools/rtl-install/launch.sh"
